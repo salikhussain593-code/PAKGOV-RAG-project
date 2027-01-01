@@ -1,7 +1,1 @@
-{
-  "total_qa": 50,
-  "grounded_cited": 37,
-  "insufficient": 13,
-  "grounded_rate": 0.74,
-  "rrf_r5_expected": 0.74
-}
+{"status": "withdrawn", "reason": "scoring matched on file name, not page; rerun app/eval/evaluate.py"}

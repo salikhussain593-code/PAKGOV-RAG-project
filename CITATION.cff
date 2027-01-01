@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it."
+title: "PAKGOV-RAG: Urdu-English retrieval over Pakistani government documents"
+authors:
+  - family-names: Hussain
+    given-names: Salik
+repository-code: "https://github.com/salikhussain593-code/PAKGOV-RAG-project"
+license: MIT

@@ -1,0 +1,13 @@
+[project]
+name = "pakgov-rag"
+version = "0.2.0"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "Salik Hussain"}]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+
+[tool.setuptools]
+packages = ["pakgov"]

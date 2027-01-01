@@ -1,0 +1,8 @@
+rank_bm25
+pymupdf
+pytesseract
+Pillow
+sentence-transformers
+streamlit
+fastapi
+uvicorn
